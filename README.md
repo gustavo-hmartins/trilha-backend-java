@@ -1,4 +1,4 @@
-![Trilha Backend Java](assets/banner.jpg)
+![Trilha Backend Java](assets/banner.png)
 
 # Trilha Backend Java
 
