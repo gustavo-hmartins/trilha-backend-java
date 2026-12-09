@@ -1,4 +1,4 @@
-# Java Fundamentos
+# Trilha Backend Java
 
 Repositório dedicado aos meus estudos de Java como parte da minha formação em desenvolvimento Back-end.
 
