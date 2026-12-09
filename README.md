@@ -1,14 +1,31 @@
 # Java Fundamentos
 
-Repositório dedicado aos meus estudos de Java,
-como parte da minha formação em desenvolvimento Back-end.
+Repositório dedicado aos meus estudos de Java como parte da minha formação em desenvolvimento Back-end.
 
-## Objetivos
+## Progresso da trilha
 
-- Consolidar os fundamentos da linguagem Java.
-- Desenvolver lógica de programação.
-- Praticar boas práticas de desenvolvimento.
-- Aprender Git e GitHub na prática.
+| Etapa | Conteúdo | Status |
+|---|---|---|
+| 02 | Java essencial | 🟡 Em andamento |
+| 03 | Orientação a objetos | ⚪ Pendente |
+| 04 | Java intermediário e moderno | ⚪ Pendente |
+
+## Etapa 02 — Java essencial
+
+- [x] Configuração do ambiente Java
+- [ ] Tipos e variáveis
+- [ ] Operadores
+- [ ] Estruturas condicionais
+- [ ] Estruturas de repetição
+- [ ] Métodos
+- [ ] Arrays
+- [ ] Projeto de gerenciamento de tarefas
+
+## Organização
+
+- `aulas`: exemplos das videoaulas.
+- `exercicios`: atividades de fixação.
+- `projeto`: entrega prática da etapa.
 
 ## Tecnologias
 
@@ -16,6 +33,6 @@ como parte da minha formação em desenvolvimento Back-end.
 - IntelliJ IDEA
 - Git e GitHub
 
-## Status
+## Objetivo
 
-Em desenvolvimento.
+Construir uma base sólida em Java para o desenvolvimento Back-end com Spring Boot.
