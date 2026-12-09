@@ -1,4 +1,4 @@
-![Trilha Backend Java](assets/banner.png)
+<img src="assets/banner.png" alt="Trilha Backend Java" width="100%">
 
 # Trilha Backend Java
 
